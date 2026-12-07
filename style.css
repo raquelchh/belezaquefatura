@@ -3,8 +3,6 @@
 @media(max-width:650px){.container{width:min(100% - 30px,520px)}.nav-wrap{height:70px}.brand{font-size:22px}.brand-mark{font-size:32px}.menu-toggle{display:block}.nav{display:none;position:absolute;left:0;right:0;top:100%;padding:15px 22px 22px;background:var(--cream);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:16px}.nav.open{display:flex}.nav .button{text-align:center}.hero{padding:42px 0 30px}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:43px;margin-top:17px}.hero-text{font-size:15px}.hero-visual{min-height:360px;margin-top:8px}.hero-photo{height:360px;width:100%;max-width:390px}.how-card{right:0;top:30px;width:185px;padding:14px}.how-card h2{font-size:16px}.how-row{font-size:11px;padding:8px 0}.how-row b{width:28px;height:28px}.floating-label{bottom:8px;left:4px}.hero-points{font-size:11px;gap:8px 13px}.benefit-grid{padding:16px 0;gap:12px}.benefit-grid>div{padding:4px 5px;gap:8px}.benefit-grid b{font-size:11px}.benefit-grid small{font-size:10px}.benefit-icon{font-size:23px}.section{padding:60px 0}.section-heading.centered{text-align:left}.track-grid,.course-list{grid-template-columns:1fr}.track-card{display:grid;grid-template-columns:115px 1fr}.track-card>img{height:100%;min-height:190px}.track-content{padding:15px}.track-content h3{font-size:19px}.track-content p{font-size:12px}.tag{font-size:9px}.course-card{min-height:0}.kits-layout{gap:22px}.kit-panel{padding:15px}.kit-tabs{gap:5px}.kit-tab{padding:8px 10px;font-size:10px}.grow-grid{grid-template-columns:1fr}.grow-card{display:grid;grid-template-columns:115px 1fr}.grow-card img{height:100%;min-height:120px}.faq-layout{grid-template-columns:1fr}.newsletter-box{padding:22px}.newsletter form{grid-template-columns:1fr}.newsletter form small{grid-column:auto}.footer-grid{grid-template-columns:1fr;gap:15px}.footer-meta{text-align:left}.cookie-banner{left:10px;right:10px;bottom:10px;display:block}.cookie-banner p{margin-bottom:10px}.cookie-banner>div{justify-content:flex-end}.back-top{right:12px;bottom:12px;width:36px;height:36px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 @media(min-width:651px){.footer-grid{grid-template-columns:1fr auto}}
-/* BLACK FRIDAY */
-
 /* destaque*/
 .promo {
   background: linear-gradient(100deg, #bd604d, #e98770);
@@ -55,8 +53,6 @@
     font-size: 10px;
   }
 }
-
-
 
 /* DEMONSTRAÇÃO DE SITE FICTÍCIO */
 .demo-browser {
@@ -876,7 +872,6 @@
 @media (prefers-reduced-motion: reduce) {
   .qz-progress span { transition: none; }
 }
-
 /* ===== AJUSTES DA OFERTA DE LANDING PAGE E DEMONSTRAÇÃO ===== */
 .site-service-heading { max-width: 760px; }
 .site-service-heading p { max-width: 650px; }
@@ -944,3 +939,18 @@
   .demo-site-contact div b { font-size: 10px; }
   .demo-contact-button { padding: 7px 8px; font-size: 6px; }
 }
+/* Prévia compacta: demonstração abre somente quando a pessoa quiser */
+.site-service-box--compact { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: start; gap: 24px; }
+.demo-preview { border: 1px solid #ead8d0; border-radius: 16px; background: #fffaf7; overflow: hidden; }
+.demo-preview > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; padding: 19px; color: #51372f; }
+.demo-preview > summary::-webkit-details-marker { display: none; }
+.demo-preview-icon { width: 42px; height: 42px; flex: 0 0 42px; display: grid; place-items: center; border-radius: 12px; background: #f7e9e2; color: #925d50; font-size: 21px; }
+.demo-preview > summary span:nth-child(2) { display: flex; flex: 1; flex-direction: column; gap: 4px; }
+.demo-preview > summary strong { font-size: 14px; }
+.demo-preview > summary small { color: #927b72; font-size: 11px; }
+.demo-preview-arrow { color: #925d50; font-size: 22px; transition: transform .2s ease; }
+.demo-preview[open] .demo-preview-arrow { transform: rotate(180deg); }
+.demo-preview .demo-browser { margin: 0 12px 10px; box-shadow: 0 8px 22px rgba(83,48,38,.09); }
+.demo-preview .demo-caption { padding: 0 12px 12px; margin: 0; }
+@media (max-width: 900px) { .site-service-box--compact { grid-template-columns: 1fr; gap: 18px; } }
+@media (max-width: 650px) { .demo-preview > summary { padding: 14px; } .demo-preview > summary strong { font-size: 13px; } }

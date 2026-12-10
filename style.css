@@ -954,3 +954,53 @@
 .demo-preview .demo-caption { padding: 0 12px 12px; margin: 0; }
 @media (max-width: 900px) { .site-service-box--compact { grid-template-columns: 1fr; gap: 18px; } }
 @media (max-width: 650px) { .demo-preview > summary { padding: 14px; } .demo-preview > summary strong { font-size: 13px; } }
+
+.social-fixed {
+  position: fixed;
+  right: 20px;
+  bottom: 25px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.social-fixed a {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 23px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,.18);
+  transition: transform .2s ease;
+}
+
+.social-fixed a:hover {
+  transform: scale(1.1);
+}
+
+.social-fixed a:first-child {
+  background: #c66f78;
+}
+
+.social-fixed a:last-child {
+  background: #25D366;
+}
+.social-fixed a {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: white;
+  font-size: 25px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,.18);
+}
+.social-fixed a:first-child { background: #E1306C; }
+.social-fixed a:last-child { background: #25D366; }

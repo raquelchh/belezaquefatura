@@ -1,9 +1,8 @@
 // ===== DADOS: uma única fonte para trilhas, kits e quiz =====
 const AREAS = {
   sobrancelhas: {
-    nome: 'Sobrancelhas', tag: 'Ótima para começar', img: 'img/marisobran.png', alt: 'Detalhe de sobrancelha bem definida',
+    nome: 'Sobrancelhas',
     link: 'https://go.hotmart.com/X108541901P?dp=1',
-    resumo: 'Aprenda design, simetria, henna e técnicas para valorizar cada rosto.',
     descricao: 'Pode combinar com quem gosta de precisão, simetria e trabalhos com detalhes.',
     cuidados: ['Estude mapeamento e simetria antes de atender.', 'Aprenda os cuidados de higiene dos instrumentos.', 'Pratique bastante para desenvolver um acabamento consistente.'],
     semana: ['Conheça os materiais básicos da área.', 'Estude os fundamentos do design de sobrancelhas.', 'Pratique as técnicas em materiais de treino.'],
@@ -14,9 +13,7 @@ const AREAS = {
     ]
   },
   cilios: {
-    nome: 'Cílios', tag: 'Técnica especializada', img: 'img/cilios.png', alt: 'Detalhe de cílios com extensão',
-    link: 'https://go.hotmart.com/X108542156P?dp=1',
-    resumo: 'Conheça técnicas de extensão, cuidados, higiene e manutenção.',
+    nome: 'Cílios', link: 'https://go.hotmart.com/X108542156P?dp=1',
     descricao: 'Pode combinar com quem gosta de precisão, concentração e procedimentos detalhados.',
     cuidados: ['Estude higiene e segurança antes de praticar.', 'Conheça os diferentes tipos de aplicação.', 'Reserve tempo para desenvolver habilidade e agilidade.'],
     semana: ['Conheça os materiais e suas funções.', 'Estude os cuidados de segurança.', 'Comece a praticar em manequim de treino.'],
@@ -27,9 +24,7 @@ const AREAS = {
     ]
   },
   maquiagem: {
-    nome: 'Maquiagem', tag: 'Criatividade e prática', img: 'img/makeup.png', alt: 'Pincel de maquiagem aplicando produto sobre a pele',
-    link: 'https://go.hotmart.com/L108542089Y?dp=1',
-    resumo: 'Explore preparação de pele, maquiagem social e produção para eventos.',
+    nome: 'Maquiagem', link: 'https://go.hotmart.com/L108542089Y?dp=1',
     descricao: 'Pode combinar com quem gosta de criatividade, cores, estilos e transformações.',
     cuidados: ['Monte seu kit aos poucos, sem comprar tudo de uma vez.', 'Pratique diferentes técnicas e tons de pele.', 'Construa um portfólio com fotos dos seus trabalhos.'],
     semana: ['Estude preparação de pele.', 'Conheça os produtos essenciais.', 'Pratique maquiagens e registre os resultados.'],
@@ -40,9 +35,7 @@ const AREAS = {
     ]
   },
   manicure: {
-    nome: 'Manicure', tag: 'Técnica especializada', img: 'img/manicure.png', alt: 'Detalhe de unha com esmalte',
-    link: 'https://go.hotmart.com/I108542127Y?dp=1',
-    resumo: 'Aprenda técnicas de manicure, preparação das unhas, esmaltação, cuidados e atendimento profissional.',
+    nome: 'Manicure', link: 'https://go.hotmart.com/I108542127Y?dp=1',
     descricao: 'Pode combinar com quem gosta de trabalhos manuais, cuidado e contato próximo com clientes.',
     cuidados: ['Estude biossegurança, esterilização e descarte.', 'Pratique preparação e esmaltação das unhas.', 'Organize um espaço adequado para trabalhar.'],
     semana: ['Conheça os materiais básicos.', 'Estude higiene e preparação das unhas.', 'Pratique técnicas básicas de esmaltação.'],
@@ -58,17 +51,11 @@ const REL = 'sponsored noopener noreferrer';
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
-// ===== TRILHAS =====
-$('#trackGrid').innerHTML = KEYS.map(k => {
-  const a = AREAS[k];
-  return `<article class="track-card"><img src="${a.img}" alt="${a.alt}" loading="lazy">
-    <div class="track-content"><span class="tag">${a.tag}</span><h3>${a.nome}</h3><p>${a.resumo}</p>
-    <a href="${a.link}" class="text-link" target="_blank" rel="${REL}">Conhecer o curso →</a></div></article>`;
-}).join('');
-
 // ===== KITS =====
 function renderKit(key) {
-  $('#kitItems').innerHTML = AREAS[key].kit.map(([nome, link]) => `
+  const list = $('#kitItems');
+  if (!list || !AREAS[key]) return;
+  list.innerHTML = AREAS[key].kit.map(([nome, link]) => `
     <div class="kit-item"><b>${nome}</b><a href="${link}" target="_blank" rel="${REL}">Ver produto →</a></div>`).join('');
   $$('.kit-tab').forEach(t => {
     const on = t.dataset.kit === key;
@@ -76,8 +63,7 @@ function renderKit(key) {
     t.setAttribute('aria-selected', on);
   });
 }
-$('#kitTabs').innerHTML = KEYS.map(k => `<button class="kit-tab" data-kit="${k}" role="tab">${AREAS[k].nome}</button>`).join('');
-$('#kitTabs').addEventListener('click', e => { if (e.target.dataset.kit) renderKit(e.target.dataset.kit); });
+$('#kitTabs')?.addEventListener('click', e => renderKit(e.target.dataset.kit));
 renderKit(KEYS[0]);
 
 // ===== QUIZ (pontos na ordem: sobrancelhas, cílios, maquiagem, manicure) =====
@@ -106,6 +92,7 @@ const QUESTIONS = [
 
 (function quiz() {
   const box = $('#qzBox');
+  if (!box) return;
   let step = 0, answers = [];
   const li = arr => arr.map(t => `<li>${t}</li>`).join('');
 
@@ -161,7 +148,7 @@ const QUESTIONS = [
 })();
 
 // ===== DEMO DO SITE (abas) =====
-$('#demoTabs').addEventListener('click', e => {
+$('#demoTabs')?.addEventListener('click', e => {
   const tab = e.target.dataset.tab;
   if (!tab) return;
   $$('#demoTabs button').forEach(b => b.classList.toggle('is-active', b === e.target));
@@ -170,7 +157,9 @@ $('#demoTabs').addEventListener('click', e => {
 
 // ===== MENU E RODAPÉ =====
 const nav = $('#nav'), toggle = $('#menuToggle');
-const setMenu = open => { nav.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open); };
-toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
-$$('a', nav).forEach(a => a.addEventListener('click', () => setMenu(false)));
-$('#year').textContent = new Date().getFullYear();
+if (nav && toggle) {
+  const setMenu = open => { nav.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open); };
+  toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  $$('a', nav).forEach(a => a.addEventListener('click', () => setMenu(false)));
+}
+if ($('#year')) $('#year').textContent = new Date().getFullYear();

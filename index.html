@@ -7,50 +7,42 @@
   <meta name="description" content="Encontre cursos de beleza para começar em sobrancelhas, cílios, maquiagem e manicure, além de kits e materiais para seus primeiros atendimentos.">
   <meta property="og:title" content="Beleza que Fatura | Aprenda, pratique e comece">
   <meta property="og:description" content="Cursos de beleza selecionados e kits para dar os primeiros passos na profissão.">
-  <link rel="icon" href="favicon.svg" type="img/svg+xml">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <title>Beleza que Fatura | Cursos e kits para começar</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>   
-<div class="promo" id="promo">
-  <div class="promo-message">
-    <strong>✦ SEU NEGÓCIO COMEÇA AQUI ✦</strong>
-    <span>Cursos, kits e seu site.</span>
-  </div>
-</div>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="promo"><strong>✦ SEU NEGÓCIO COMEÇA AQUI ✦</strong><span>Cursos, kits e seu site.</span></div>
+
   <header class="header" id="header">
     <div class="container nav-wrap">
-      <a class="brand" href="#inicio" aria-label="Beleza que Fatura - início">
-        <span class="brand-mark" aria-hidden="true">✿</span>
-        <span>Beleza <b>que Fatura</b></span>
-      </a>
+      <a class="brand" href="#inicio" aria-label="Beleza que Fatura - início"><span class="brand-mark" aria-hidden="true">✿</span><span>Beleza <b>que Fatura</b></span></a>
       <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" type="button">Menu</button>
-     <nav class="nav" id="nav">
-  <a href="#teste">✨ Faça o teste</a>
-  <a href="#trilhas">Cursos</a>
-  <a href="#kits">Kits</a>
-  <a href="#faq">Dúvidas</a>
-  <a href="#landing-page" class="nav-service-link">Crie seu site</a>
-  <a class="button button-dark nav-cta" href="#teste">
-    Descobrir minha área →
-  </a>
-</nav>
+      <nav class="nav" id="nav">
+        <a href="#teste">✨ Faça o teste</a>
+        <a href="#trilhas">Cursos</a>
+        <a href="#kits">Kits</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#landing-page" class="nav-service-link">Crie seu site</a>
+        <a class="button button-dark" href="#teste">Descobrir minha área →</a>
+      </nav>
     </div>
   </header>
 
   <main id="conteudo">
     <section class="hero" id="inicio">
-      <div class="hero-deco deco-one"></div><div class="hero-deco deco-two"></div>
       <div class="container hero-grid">
-        <div class="hero-copy">
+        <div>
           <span class="eyebrow">Cursos de beleza · Kit para começar</span>
           <h1>Aprenda uma profissão em beleza e comece a construir <em>seu próprio negócio.</em></h1>
           <p class="hero-text">Encontre cursos online de sobrancelhas, cílios, maquiagem e manicure, compare opções e descubra os materiais para dar seus primeiros passos.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#trilhas">Descobrir meu curso <span>→</span></a></div>
+          <a class="button button-primary" href="#trilhas">Descobrir meu curso <span>→</span></a>
           <ul class="hero-points"><li>Aulas online</li><li>Opções para iniciantes</li><li>Cursos e kits em um só lugar</li></ul>
         </div>
         <div class="hero-visual">
@@ -65,7 +57,6 @@
         </div>
       </div>
     </section>
-    
 
     <section class="benefit-strip">
       <div class="container benefit-grid">
@@ -76,200 +67,132 @@
       </div>
     </section>
 
-<section class="qz section" id="teste" aria-labelledby="qz-titulo">
-  <div class="qz-wrap">
-    <div class="qz-heading">
-      <span class="eyebrow">DESCUBRA SUA ÁREA</span>
-      <h2 id="qz-titulo">Qual profissão de beleza cabe na sua vida?</h2>
-      <p class="qz-lead">Responda 5 perguntas sobre sua rotina, seus interesses e seus planos. No final, veja qual área pode ser um bom ponto de partida para você.</p>
-    </div>
-    <div class="qz-box" id="qzBox" aria-live="polite"></div>
-  </div>
-</section>
+    <section class="qz section" id="teste" aria-labelledby="qz-titulo">
+      <div class="qz-wrap">
+        <div class="section-heading centered">
+          <span class="eyebrow">Descubra sua área</span>
+          <h2 id="qz-titulo">Qual profissão de beleza cabe na sua vida?</h2>
+          <p>Responda 5 perguntas sobre sua rotina, seus interesses e seus planos. No final, veja qual área pode ser um bom ponto de partida para você.</p>
+        </div>
+        <div class="qz-box" id="qzBox" aria-live="polite"></div>
+      </div>
+    </section>
 
-    <section class="tracks section" id="trilhas">
+    <section class="section" id="trilhas">
       <div class="container">
         <div class="section-heading centered"><span class="eyebrow">Encontre sua área</span><h2>Escolha sua trilha e comece hoje</h2><p>Cursos selecionados para quem deseja aprender uma técnica de beleza e desenvolver novas habilidades.</p></div>
         <div class="track-grid">
-          <article class="track-card"><img src="img/marisobran.png" alt="Detalhe de sobrancelha bem definida"><div class="track-content"><span class="tag">Ótima para começar</span><h3>Sobrancelhas</h3><p>Aprenda design, simetria, henna e técnicas para valorizar cada rosto.</p><a href="https://go.hotmart.com/X108541901P?dp=1" class="text-link" target="_blank" rel="sponsored noopener noreferrer">Conhecer o curso <span>→</span></a></div></article>
-          <article class="track-card"><img src="img/cilios.png" alt="Detalhe de cílios com extensão"><div class="track-content"><span class="tag">Técnica especializada</span><h3>Cílios</h3><p>Conheça técnicas de extensão, cuidados, higiene e manutenção.</p><a href="https://go.hotmart.com/X108542156P?dp=1" class="text-link" target="_blank" rel="sponsored noopener noreferrer">Conhecer o curso <span>→</span></a></div></article>
-          <article class="track-card"><img src="img/makeup.png" alt="Pincel de maquiagem sendo usado para aplicar produto sobre a pele em um ambiente profissional de beleza"><div class="track-content"><span class="tag">Criatividade e prática</span><h3>Maquiagem</h3><p>Explore preparação de pele, maquiagem social e produção para eventos.</p><a href="https://go.hotmart.com/L108542089Y?dp=1" class="text-link" target="_blank" rel="sponsored noopener noreferrer">Conhecer o curso <span>→</span></a></div></article>
-          <article class="track-card"><img src="img/manicure.png" alt="Detalhe de unha com esmalte"><div class="track-content"><span class="tag">Técnica especializada</span><h3>Manicure</h3><p>Aprenda técnicas de manicure, preparação das unhas, esmaltação, cuidados e atendimento profissional.</p><a href="https://go.hotmart.com/I108542127Y?dp=1" class="text-link" target="_blank" rel="sponsored noopener noreferrer">Conhecer o curso <span>→</span></a></div></article>
+          <article class="track-card"><img src="img/marisobran.png" alt="Detalhe de sobrancelha bem definida" loading="lazy"><div class="track-content"><span class="tag">Ótima para começar</span><h3>Sobrancelhas</h3><p>Aprenda design, simetria, henna e técnicas para valorizar cada rosto.</p><a class="text-link" href="https://go.hotmart.com/X108541901P?dp=1" target="_blank" rel="sponsored noopener noreferrer">Conhecer o curso →</a></div></article>
+          <article class="track-card"><img src="img/cilios.png" alt="Detalhe de cílios com extensão" loading="lazy"><div class="track-content"><span class="tag">Técnica especializada</span><h3>Cílios</h3><p>Conheça técnicas de extensão, cuidados, higiene e manutenção.</p><a class="text-link" href="https://go.hotmart.com/X108542156P?dp=1" target="_blank" rel="sponsored noopener noreferrer">Conhecer o curso →</a></div></article>
+          <article class="track-card"><img src="img/makeup.png" alt="Pincel de maquiagem aplicando produto sobre a pele" loading="lazy"><div class="track-content"><span class="tag">Criatividade e prática</span><h3>Maquiagem</h3><p>Explore preparação de pele, maquiagem social e produção para eventos.</p><a class="text-link" href="https://go.hotmart.com/L108542089Y?dp=1" target="_blank" rel="sponsored noopener noreferrer">Conhecer o curso →</a></div></article>
+          <article class="track-card"><img src="img/manicure.png" alt="Detalhe de unha com esmalte" loading="lazy"><div class="track-content"><span class="tag">Técnica especializada</span><h3>Manicure</h3><p>Aprenda técnicas de manicure, preparação das unhas, esmaltação, cuidados e atendimento profissional.</p><a class="text-link" href="https://go.hotmart.com/I108542127Y?dp=1" target="_blank" rel="sponsored noopener noreferrer">Conhecer o curso →</a></div></article>
         </div>
       </div>
     </section>
-
-    
 
     <section class="kits section" id="kits">
       <div class="container kits-layout">
-        <div class="kits-intro"><span class="eyebrow">Materiais para praticar</span><h2>Monte seu kit sem complicação</h2><p>Depois de escolher o curso, veja sugestões de materiais para estudar e praticar. Confira preço e frete no anúncio recomendado.</p><div class="store-pills"></div></div>
-        <div class="kit-panel"><div class="kit-tabs" role="tablist" aria-label="Escolha a área do kit"><button class="kit-tab active" data-kit="sobrancelhas" role="tab" aria-selected="true">Sobrancelhas</button><button class="kit-tab" data-kit="cilios" role="tab" aria-selected="false">Cílios</button><button class="kit-tab" data-kit="maquiagem" role="tab" aria-selected="false">Maquiagem</button>
-        <button class="kit-tab" data-kit="manicure" role="tab" aria-selected="false">Manicure</button>
-        </div><div id="kitItems" class="kit-items"></div></div>
+        <div><span class="eyebrow">Materiais para praticar</span><h2>Monte seu kit sem complicação</h2><p>Depois de escolher o curso, veja sugestões de materiais para estudar e praticar. Confira preço e frete no anúncio recomendado.</p></div>
+        <div class="kit-panel">
+          <div class="kit-tabs" id="kitTabs" role="tablist" aria-label="Escolha a área do kit"><button class="kit-tab active" data-kit="sobrancelhas" role="tab" aria-selected="true">Sobrancelhas</button><button class="kit-tab" data-kit="cilios" role="tab" aria-selected="false">Cílios</button><button class="kit-tab" data-kit="maquiagem" role="tab" aria-selected="false">Maquiagem</button><button class="kit-tab" data-kit="manicure" role="tab" aria-selected="false">Manicure</button></div>
+          <div id="kitItems"></div>
+        </div>
       </div>
     </section>
 
-<section class="site-service section" id="landing-page">
-  <div class="container">
-    <div class="site-service-heading">
-      <span class="eyebrow">OFERTA ESPECIAL • ATÉ 12/12/2026</span>
-      <h2>Seu trabalho merece uma presença profissional.</h2>
-      <p>Mostre seus serviços e facilite os agendamentos pelo WhatsApp.</p>
-    </div>
-
-    <div class="site-service-box site-service-box--compact">
-      <div class="site-service-copy site-offer-card">
-        <span class="service-highlight">✦ CONDIÇÃO ESPECIAL DE LANÇAMENTO</span>
-        <div class="offer-price-block">
-          <span class="offer-before">De <del>R$ 500,00</del></span>
-          <span class="offer-now-label">Agora por</span>
-          <div class="offer-price-line">
-            <strong class="offer-price">R$ 150<small>,00</small></strong>
-            <span class="offer-discount">70% OFF</span>
-          </div>
+    <section class="site-service section" id="landing-page">
+      <div class="container">
+        <div class="section-heading centered">
+          <span class="eyebrow">Oferta especial • até 12/12/2026</span>
+          <h2>Seu trabalho merece uma presença profissional.</h2>
+          <p>Mostre seus serviços e facilite os agendamentos pelo WhatsApp.</p>
         </div>
-
-        <div class="offer-gift">
-          <span class="offer-gift-icon" aria-hidden="true">🎁</span>
-          <div>
-            <strong>Ganhe uma guia gratuita!</strong>
-            <span>Como conquistar seus primeiros clientes na beleza.</span>
-          </div>
-        </div>
-
-        <div class="offer-includes" aria-label="O que está incluído">
-          <span>✓ Sua marca e seus serviços</span>
-          <span>✓ Botão de contato pelo WhatsApp</span>
-          <span>✓ Adaptada para celular</span>
-        </div>
-
-        <a
-          class="button site-service-button offer-cta"
-          href="https://wa.me/5548999104290?text=Ol%C3%A1%21%20Quero%20aproveitar%20a%20oferta%20da%20landing%20page%20por%20R%24%20150%20com%20a%20guia%20gratuita."
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          QUERO APROVEITAR A OFERTA →
-        </a>
-        <p class="offer-deadline">Oferta válida até <strong>12/12/2026</strong>.</p>
-        <p class="site-service-note">O domínio próprio é opcional e contratado à parte.</p>
-      </div>
-
-      <div class="site-service-visual site-demo-compact">
-        <details class="demo-preview">
-          <summary>
-            <span class="demo-preview-icon" aria-hidden="true">▣</span>
-            <span><strong>Veja como pode ficar sua página</strong><small>Exemplo rápido • toque para visualizar</small></span>
-            <span class="demo-preview-arrow" aria-hidden="true">⌄</span>
-          </summary>
-          <div class="demo-browser">
-          <div class="demo-browser-bar">
-            <div class="demo-browser-dots"><i></i><i></i><i></i></div>
-            <span>www.studiobella.com.br</span>
-            <span class="demo-lock">●</span>
+        <div class="site-box">
+          <div class="offer">
+            <span class="service-highlight">✦ CONDIÇÃO ESPECIAL DE LANÇAMENTO</span>
+            <div class="offer-price-block">
+              <span>De <del>R$ 500,00</del></span>
+              <span>Agora por</span>
+              <div class="offer-price-line"><strong class="offer-price">R$ 150<small>,00</small></strong><span class="offer-discount">70% OFF</span></div>
+            </div>
+            <div class="offer-gift"><span aria-hidden="true">🎁</span><div><strong>Ganhe uma guia gratuita!</strong><span>Como conquistar seus primeiros clientes na beleza.</span></div></div>
+            <div class="offer-includes"><span>✓ Sua marca e seus serviços</span><span>✓ Botão de contato pelo WhatsApp</span><span>✓ Adaptada para celular</span></div>
+            <a class="button offer-cta" href="https://wa.me/5548999104290?text=Ol%C3%A1%21%20Quero%20aproveitar%20a%20oferta%20da%20landing%20page%20por%20R%24%20150%20com%20a%20guia%20gratuita." target="_blank" rel="noopener noreferrer">QUERO APROVEITAR A OFERTA →</a>
+            <p class="note">Oferta válida até <strong>12/12/2026</strong>. O domínio próprio é opcional e contratado à parte.</p>
           </div>
 
-          <div class="demo-site demo-site-interactive" id="demoSite">
-            <header class="demo-site-header">
-              <div class="demo-brand">
-                <span class="demo-brand-name">Studio Bella</span>
-                <small>BELEZA & ESTÉTICA</small>
-              </div>
-              <nav class="demo-tabs" aria-label="Navegue pelo exemplo">
-                <button type="button" class="demo-tab is-active" data-demo-tab="inicio" aria-pressed="true">Início</button>
-                <button type="button" class="demo-tab" data-demo-tab="servicos" aria-pressed="false">Serviços</button>
-                <button type="button" class="demo-tab" data-demo-tab="contato" aria-pressed="false">Contato</button>
-              </nav>
-            </header>
-
-            <div class="demo-panel is-active" data-demo-panel="inicio">
-              <div class="demo-site-hero demo-site-hero-compact">
-                <div class="demo-site-hero-copy">
-                  <span class="demo-kicker">BELEZA • CUIDADO • AUTOESTIMA</span>
-                  <h3>Realce sua beleza. Agende seu horário.</h3>
-                  <p>Conheça meu trabalho e escolha seu cuidado favorito.</p>
-                  <span class="demo-site-cta">AGENDAR PELO WHATSAPP ↗</span>
+          <details class="demo-preview">
+            <summary>
+              <span class="demo-preview-icon" aria-hidden="true">▣</span>
+              <span><strong>Veja como pode ficar sua página</strong><small>Exemplo rápido • toque para visualizar</small></span>
+              <span class="demo-preview-arrow" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="demo-browser">
+              <div class="demo-bar"><span>● ● ●</span><span>www.studiobella.com.br</span></div>
+              <div class="demo-site">
+                <header>
+                  <div><span class="demo-brand">Studio Bella</span><small>BELEZA & ESTÉTICA</small></div>
+                  <nav id="demoTabs" aria-label="Navegue pelo exemplo">
+                    <button type="button" class="is-active" data-tab="inicio">Início</button>
+                    <button type="button" data-tab="servicos">Serviços</button>
+                    <button type="button" data-tab="contato">Contato</button>
+                  </nav>
+                </header>
+                <div class="demo-panel" data-panel="inicio">
+                  <div class="demo-hero">
+                    <div><span class="demo-kicker">BELEZA • CUIDADO • AUTOESTIMA</span><h3>Realce sua beleza. Agende seu horário.</h3><p>Conheça meu trabalho e escolha seu cuidado favorito.</p><span class="demo-cta">AGENDAR PELO WHATSAPP ↗</span></div>
+                    <img src="https://images.unsplash.com/photo-1583001809873-a128495da465?auto=format&fit=crop&w=700&q=85" alt="Exemplo ilustrativo de ambiente de beleza">
+                  </div>
                 </div>
-                <img class="demo-hero-photo" src="https://images.unsplash.com/photo-1583001809873-a128495da465?auto=format&fit=crop&w=700&q=85" alt="Exemplo ilustrativo de ambiente de beleza">
+                <div class="demo-panel" data-panel="servicos" hidden>
+                  <h4>Meus serviços</h4>
+                  <div class="demo-services">
+                    <article><img src="https://images.unsplash.com/photo-1589710751893-f9a6770ad71b?auto=format&fit=crop&w=400&q=85" alt="Exemplo de extensão de cílios"><b>Extensão de cílios</b></article>
+                    <article><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=85" alt="Exemplo de design de sobrancelhas"><b>Design de sobrancelhas</b></article>
+                    <article><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=400&q=85" alt="Exemplo de serviço de beleza"><b>Lash lifting</b></article>
+                  </div>
+                </div>
+                <div class="demo-panel demo-contact" data-panel="contato" hidden>
+                  <span class="demo-kicker">VAMOS CONVERSAR?</span><h3>Seu próximo horário pode começar aqui.</h3><p>Uma forma simples de apresentar seu trabalho e receber mensagens.</p><span class="demo-cta">CHAMAR NO WHATSAPP ↗</span>
+                </div>
+                <footer>STUDIO BELLA • EXEMPLO ILUSTRATIVO</footer>
               </div>
             </div>
-
-            <div class="demo-panel" data-demo-panel="servicos" hidden>
-              <div class="demo-section-title">
-                <span>STUDIO BELLA</span>
-                <h4>Meus serviços</h4>
-              </div>
-              <div class="demo-service-grid">
-                <article>
-                  <img src="https://images.unsplash.com/photo-1589710751893-f9a6770ad71b?auto=format&fit=crop&w=400&q=85" alt="Exemplo de extensão de cílios">
-                  <b>Extensão de cílios</b>
-                </article>
-                <article>
-                  <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=85" alt="Exemplo de design de sobrancelhas">
-                  <b>Design de sobrancelhas</b>
-                </article>
-                <article>
-                  <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=400&q=85" alt="Exemplo de serviço de beleza">
-                  <b>Lash lifting</b>
-                </article>
-              </div>
-            </div>
-
-            <div class="demo-panel demo-contact-panel" data-demo-panel="contato" hidden>
-              <span class="demo-kicker">VAMOS CONVERSAR?</span>
-              <h3>Seu próximo horário pode começar aqui.</h3>
-              <p>Uma forma simples de apresentar seu trabalho e receber mensagens.</p>
-              <span class="demo-site-cta">CHAMAR NO WHATSAPP ↗</span>
-            </div>
-            <footer class="demo-site-footer">STUDIO BELLA • EXEMPLO ILUSTRATIVO</footer>
-          </div>
-          </div>
-          <p class="demo-caption">Exemplo ilustrativo. Sua página terá seu nome, fotos e serviços.</p>
-        </details>
+            <p class="demo-caption">Exemplo ilustrativo. Sua página terá seu nome, fotos e serviços.</p>
+          </details>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
-  
-    <section class="faq section" id="faq">
-      <div class="container faq-layout"><div><span class="eyebrow">Estamos aqui para ajudar</span><h2>Dúvidas rápidas</h2><p>Respostas rápidas sobre nossos cursos e a criação da sua página.</p></div><div class="faq-list">
-        <details><summary>O Beleza que Fatura vende os cursos?</summary><p>Não. O site apresenta e recomenda cursos oferecidos por produtores independentes. Ao clicar em um curso, você será direcionada à página oficial de venda, como a Hotmart, quando esse for o canal utilizado pelo produtor.</p></details>
-        <details><summary>Como funciona a garantia do curso?</summary><p>O prazo e as regras de reembolso devem ser conferidos na página oficial de cada curso, antes da compra. Não presumimos que todos os produtores ofereçam as mesmas condições.</p></details>
-<details>
-  <summary>O que está incluído na landing page?</summary>
-  <p>Uma página personalizada com o nome do seu negócio, fotos, serviços e botão de contato pelo WhatsApp, adaptada para celular e computador. O valor é R$ 150. O domínio próprio é opcional e contratado à parte.</p>
-</details>
-<details>
-  <summary>Como recebo a guia gratuita?</summary>
-  <p>Ao contratar a landing page pelo WhatsApp, você ganha a guia digital “Como conquistar seus primeiros clientes”. Enviamos o arquivo por WhatsApp ou e-mail, como você preferir.</p>
-</details>
-    </div></div>
     </section>
-  
+
+    <section class="faq section" id="faq">
+      <div class="container faq-layout">
+        <div><span class="eyebrow">Estamos aqui para ajudar</span><h2>Dúvidas rápidas</h2><p>Respostas rápidas sobre nossos cursos e a criação da sua página.</p></div>
+        <div class="faq-list">
+          <details><summary>O Beleza que Fatura vende os cursos?</summary><p>Não. O site apresenta e recomenda cursos oferecidos por produtores independentes. Ao clicar em um curso, você será direcionada à página oficial de venda, como a Hotmart, quando esse for o canal utilizado pelo produtor.</p></details>
+          <details><summary>Como funciona a garantia do curso?</summary><p>O prazo e as regras de reembolso devem ser conferidos na página oficial de cada curso, antes da compra. Não presumimos que todos os produtores ofereçam as mesmas condições.</p></details>
+          <details><summary>O que está incluído na landing page?</summary><p>Uma página personalizada com o nome do seu negócio, fotos, serviços e botão de contato pelo WhatsApp, adaptada para celular e computador. O valor é R$ 150. O domínio próprio é opcional e contratado à parte.</p></details>
+          <details><summary>Como recebo a guia gratuita?</summary><p>Ao contratar a landing page pelo WhatsApp, você ganha a guia digital “Como conquistar seus primeiros clientes”. Enviamos o arquivo por WhatsApp ou e-mail, como você preferir.</p></details>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
-  <div class="container footer-grid">
-    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">✿</span><span>Beleza <b>que Fatura</b></span></a>
-    <div class="footer-meta">
-      <span>© <span id="year"></span> Beleza que Fatura</span>
-      <a href="privacidade.html">Privacidade</a>
-      <a href="mailto:belezaque.faturaa@gmail.com">belezaque.faturaa@gmail.com</a>
+    <div class="container footer-grid">
+      <a class="brand" href="#inicio"><span class="brand-mark">✿</span><span>Beleza <b>que Fatura</b></span></a>
+      <div class="footer-meta">
+        <span>© <span id="year"></span> Beleza que Fatura</span>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="mailto:belezaque.faturaa@gmail.com">belezaque.faturaa@gmail.com</a>
+      </div>
     </div>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  </div>
-  
-<div class="social-fixed">
-  <a href="https://www.instagram.com/belezaque.faturaa/" target="_blank" aria-label="Instagram">
-    <i class="fa-brands fa-instagram"></i>
-  </a>
+  </footer>
 
-  <a href="https://wa.me/5548999104290" target="_blank" aria-label="WhatsApp">
-    <i class="fa-brands fa-whatsapp"></i>
-  </a>
-</div>
-</footer>
-<script src="script.js"></script>
+  <div class="social-fixed">
+    <a href="https://www.instagram.com/belezaque.faturaa/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://wa.me/5548999104290" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>

@@ -147,14 +147,6 @@ const QUESTIONS = [
   showQuestion();
 })();
 
-// ===== DEMO DO SITE (abas) =====
-$('#demoTabs')?.addEventListener('click', e => {
-  const tab = e.target.dataset.tab;
-  if (!tab) return;
-  $$('#demoTabs button').forEach(b => b.classList.toggle('is-active', b === e.target));
-  $$('.demo-panel').forEach(p => p.hidden = p.dataset.panel !== tab);
-});
-
 // ===== MENU E RODAPÉ =====
 const nav = $('#nav'), toggle = $('#menuToggle');
 if (nav && toggle) {
